@@ -9,7 +9,7 @@
   become: yes
   vars:
     app_dir: "/var/www/gamebot"
-    repo_url: "https://github.com/Amitsingh9693/Devopsca3.git"
+    repo_url: "https://github.com/raushan165/Devops_ca3.git"
     git_branch: "master"
     backend_port: 5000
     rawg_api_key: "ae1cc50a0ccd4a0da6d2c7da5f14f98f"
